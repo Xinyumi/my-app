@@ -1,0 +1,23 @@
+# 1. Create the project with pnpm
+pnpm create next-app@latest my-app \
+  --typescript \
+  --tailwind \
+  --eslint \
+  --app \
+  --src-dir \
+  --import-alias "@/*"
+
+# 2. Jump in
+cd my-app
+
+# 3. Start the dev server with pnpm
+pnpm dev
+
+# 2. Jump in
+cd my-app
+
+# 3. Start the dev server with pnpm
+pnpm dev
+
+
+could you help to update the project to AI application , which has a frontend which  text to image, and has a backend which integret APi
